@@ -1,0 +1,6 @@
+{
+  "name": "chifaNet",
+  "description": "A premium Electronic Medical Record (EMR/DME) ecosystem connecting patients, doctors, laboratories, and pharmacies. Inspired by modern healthcare startups and premium enterprise SaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
